@@ -253,6 +253,20 @@
    "w": 1080,
    "h": 1920,
    "dur": 40
+  },
+  {
+   "id": "my62x5ixa7mg",
+   "sec": "shahrdari",
+   "type": "video",
+   "src": "media/shahrdari/my62x5ixa7mg.mp4",
+   "title": "پرداخت عوارض در کافه",
+   "desc": "",
+   "size": 31794604,
+   "date": 1798389921388,
+   "poster": "media/shahrdari/my62x5ixa7mg-poster.jpg",
+   "w": 1026,
+   "h": 1824,
+   "dur": 78.343991
   }
  ]
 }
