@@ -295,6 +295,20 @@
    "w": 1264,
    "h": 720,
    "dur": 27.678186
+  },
+  {
+   "id": "my6324r3j1jv",
+   "sec": "shahrdari",
+   "type": "video",
+   "src": "media/shahrdari/my6324r3j1jv.mp4",
+   "title": "دوربین کنترل سرعت بلوار بهشت",
+   "desc": "",
+   "size": 32443243,
+   "date": 1798390152986,
+   "poster": "media/shahrdari/my6324r3j1jv-poster.jpg",
+   "w": 1264,
+   "h": 720,
+   "dur": 79.643991
   }
  ]
 }
