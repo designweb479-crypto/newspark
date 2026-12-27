@@ -16,6 +16,22 @@
    "iv": "iSUdu0cEf/UGNjsv",
    "ct": "qRHw5eeA9ctBl9JOTwIT8fEcxqckkfLeLOAGCnOeuyjidBpROark41SlsomWL2tQX8LS/hReoYGapGso7F5AmdslCRUD76H7UnbyhVLyN8vZ6zMy3IyZBgBSfWMtZbtgfq+55pjvKfxXuHJn2w==",
    "it": 310000
+  },
+  {
+   "u": "arash",
+   "role": "admin",
+   "perms": {
+    "upload": true,
+    "edit": true,
+    "delete": true,
+    "sections": true,
+    "admins": false
+   },
+   "secs": "*",
+   "salt": "bfAzSjdKT5sOamk625YYNg==",
+   "iv": "P7vl+JeW3Fvgs3/O",
+   "ct": "hjfp3dazBeDW4S45IB00k1cNBpFgC6Xa6wWESE+OgRDsr+UcRYL0CTnMWWrV0ODMJ4Tl4uUEp3Idh7Trt9L8jj+20W1mggiBkYvdaIgQ2N9xdYMdHq0bQgIAEKSd7WxKPyxGJ5ejD5N04OTq/Q==",
+   "it": 310000
   }
  ]
 }
