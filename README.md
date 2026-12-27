@@ -1,2 +1,0 @@
-# newspark
-New Spark showcase
