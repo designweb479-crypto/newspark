@@ -309,6 +309,20 @@
    "w": 1264,
    "h": 720,
    "dur": 79.643991
+  },
+  {
+   "id": "my6dt60xfvis",
+   "sec": "teaser",
+   "type": "video",
+   "src": "media/teaser/my6dt60xfvis.mp4",
+   "title": "rezaei_kebab_teaser_9x16_small",
+   "desc": "",
+   "size": 40099343,
+   "date": 1798408211206,
+   "poster": "media/teaser/my6dt60xfvis-poster.jpg",
+   "w": 1080,
+   "h": 1920,
+   "dur": 42.069
   }
  ]
 }
