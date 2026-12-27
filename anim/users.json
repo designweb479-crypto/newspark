@@ -1,0 +1,21 @@
+{
+ "v": 1,
+ "users": [
+  {
+   "u": "admin",
+   "role": "owner",
+   "perms": {
+    "upload": true,
+    "edit": true,
+    "delete": true,
+    "sections": true,
+    "admins": true
+   },
+   "secs": "*",
+   "salt": "DOHSNLOte1D1fmfc/k72sg==",
+   "iv": "iSUdu0cEf/UGNjsv",
+   "ct": "qRHw5eeA9ctBl9JOTwIT8fEcxqckkfLeLOAGCnOeuyjidBpROark41SlsomWL2tQX8LS/hReoYGapGso7F5AmdslCRUD76H7UnbyhVLyN8vZ6zMy3IyZBgBSfWMtZbtgfq+55pjvKfxXuHJn2w==",
+   "it": 310000
+  }
+ ]
+}

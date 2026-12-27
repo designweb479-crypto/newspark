@@ -1,0 +1,47 @@
+{
+ "sections": [
+  {
+   "id": "shahrdari",
+   "title": "شهرداری",
+   "desc": "",
+   "order": 0
+  },
+  {
+   "id": "fun",
+   "title": "کلیپ‌های فان",
+   "desc": "",
+   "order": 1
+  },
+  {
+   "id": "sad",
+   "title": "کلیپ‌های غمگین",
+   "desc": "",
+   "order": 2
+  },
+  {
+   "id": "edits",
+   "title": "ادیت‌های خفن",
+   "desc": "",
+   "order": 3
+  },
+  {
+   "id": "teaser",
+   "title": "تیزر",
+   "desc": "",
+   "order": 4
+  },
+  {
+   "id": "motion",
+   "title": "موشن‌گرافیک",
+   "desc": "",
+   "order": 5
+  },
+  {
+   "id": "other",
+   "title": "سایر",
+   "desc": "",
+   "order": 6
+  }
+ ],
+ "items": []
+}
