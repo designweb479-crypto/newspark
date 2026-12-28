@@ -337,6 +337,20 @@
    "w": 1264,
    "h": 720,
    "dur": 28.698458
+  },
+  {
+   "id": "my7p7isv4eu3",
+   "sec": "edits",
+   "type": "video",
+   "src": "media/edits/my7p7isv4eu3.mp4",
+   "title": "کاباره دهه ۷۰",
+   "desc": "",
+   "size": 9741434,
+   "date": 1798487821280,
+   "poster": "media/edits/my7p7isv4eu3-poster.jpg",
+   "w": 1280,
+   "h": 720,
+   "dur": 50.686708
   }
  ]
 }
