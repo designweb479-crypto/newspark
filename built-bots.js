@@ -1,1 +1,0 @@
-window.NS_BOTS_BUILT=["trader","price-alert","trade-journal","site-chat","telegram-admin","qr","invoice","expense","appointment","restaurant-order"];
