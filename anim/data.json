@@ -323,6 +323,20 @@
    "w": 1080,
    "h": 1920,
    "dur": 42.069
+  },
+  {
+   "id": "my7p686c0yzn",
+   "sec": "edits",
+   "type": "video",
+   "src": "media/edits/my7p686c0yzn.mp4",
+   "title": "چای دو افسانه",
+   "desc": "",
+   "size": 8021604,
+   "date": 1798487761425,
+   "poster": "media/edits/my7p686c0yzn-poster.jpg",
+   "w": 1264,
+   "h": 720,
+   "dur": 28.698458
   }
  ]
 }
