@@ -393,6 +393,20 @@
    "w": 1264,
    "h": 720,
    "dur": 43.930748
+  },
+  {
+   "id": "myalu1jrnmxf",
+   "sec": "other",
+   "type": "video",
+   "src": "media/other/myalu1jrnmxf.mp4",
+   "title": "مسیر خاطره",
+   "desc": "",
+   "size": 2466682,
+   "date": 1798663552655,
+   "poster": "media/other/myalu1jrnmxf-poster.jpg",
+   "w": 1280,
+   "h": 720,
+   "dur": 19.689116
   }
  ]
 }
