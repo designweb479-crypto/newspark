@@ -407,6 +407,20 @@
    "w": 1280,
    "h": 720,
    "dur": 19.689116
+  },
+  {
+   "id": "myaluztftekv",
+   "sec": "shahrdari",
+   "type": "video",
+   "src": "media/shahrdari/myaluztftekv.mp4",
+   "title": "قهرمانان نارنجی‌پوش",
+   "desc": "",
+   "size": 15994051,
+   "date": 1798663596756,
+   "poster": "media/shahrdari/myaluztftekv-poster.jpg",
+   "w": 852,
+   "h": 480,
+   "dur": 93.929375
   }
  ]
 }
